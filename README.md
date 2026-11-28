@@ -143,7 +143,7 @@ npm run test:watch  # режим наблюдения
 
 ## 🚀 Деплой
 
-Проект задеплоен на **Cloudflare Pages**: [ссылка на деплой]
+Проект задеплоен на **vercel**: https://sky-fitness-pro-review-po4o56nm4-aleksandra19.vercel.app
 
 ## 📜 Скрипты
 
